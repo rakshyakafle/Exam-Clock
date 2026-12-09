@@ -1,0 +1,91 @@
+body {
+  margin: 0;
+  background-color: white;
+  font-family: Arial, sans-serif;
+  color: #172554;
+  text-align: center;
+}
+
+#root {
+  max-width: 1100px;
+  margin: auto;
+  padding: 30px;
+}
+
+h1 {
+  font-size: 60px;
+  margin: 15px 0;
+  font-variant-numeric: tabular-nums;
+}
+
+h2 {
+  font-size: 24px;
+  font-weight: normal;
+  color: #475569;
+  margin: 20px 0 10px;
+}
+
+input {
+  font-family: Arial, sans-serif;
+  font-size: 24px;
+  padding: 10px 15px;
+  border: 1px solid #aaaaaa;
+  border-radius: 6px;
+  background-color: white;
+  color: #172554;
+  cursor: pointer;
+}
+
+input:focus {
+  outline: 2px solid #172554;
+}
+
+.exam-title {
+  font-size: 40px;
+  margin-bottom: 30px;
+  border-bottom: 2px solid #dddddd;
+  padding-bottom: 20px;
+}
+
+.time-inputs {
+  display: flex;
+  justify-content: center;
+  gap: 80px;
+  margin-bottom: 30px;
+}
+
+.current-time {
+  padding: 25px 0;
+}
+
+.current-time h1 {
+  font-size: 100px;
+}
+
+.time-results {
+  display: flex;
+  justify-content: center;
+  gap: 80px;
+  border-top: 2px solid #dddddd;
+  padding-top: 20px;
+}
+
+.time-results h1 {
+  font-size: 48px;
+}
+
+@media (max-width: 600px) {
+  .time-inputs,
+  .time-results {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .current-time h1 {
+    font-size: 55px;
+  }
+
+  .time-results h1 {
+    font-size: 36px;
+  }
+}
