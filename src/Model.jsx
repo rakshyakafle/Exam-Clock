@@ -3,7 +3,11 @@ class Model {
     this.state = {
       current_time: new Date(),
       start_time: "",
-      end_time: ""
+      end_time: "",
+      draft_start_time:"",
+      draft_end_time:"",
+      error:"",
+      darl_mode: false
     };
   }
 
